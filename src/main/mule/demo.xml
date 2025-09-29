@@ -10,5 +10,8 @@ http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/htt
 	<flow name="demoFlow" doc:id="3ee165b6-5db7-40b6-804d-4bc731919be9" >
 		<http:listener doc:name="Listener" doc:id="b9773b49-f8ee-4ebc-b656-e79308a217f1" config-ref="HTTP_Listener_config" path="/demo"/>
 		<logger level="INFO" doc:name="Logger" doc:id="0f8ddd82-a628-4088-a1cf-63828b4c35eb" message="Hi, I am working and added the project git repository for the second time"/>
+		<logger level="INFO" doc:name="Logger" doc:id="0f8ddd82-a628-4088-a1cf-63828b4c35eb" message="second logger for pull check"/>
+
 	</flow>
+
 </mule>
